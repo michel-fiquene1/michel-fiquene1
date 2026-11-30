@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub contribution animation</title>
+  <desc id="desc">Placeholder shown until the first automated contribution update.</desc>
+  <rect width="900" height="150" rx="16" fill="#f6f8fa"/>
+  <g fill="#d0d7de">
+    <rect x="70" y="48" width="13" height="13" rx="3"/><rect x="91" y="48" width="13" height="13" rx="3"/><rect x="112" y="48" width="13" height="13" rx="3"/>
+    <rect x="70" y="69" width="13" height="13" rx="3"/><rect x="91" y="69" width="13" height="13" rx="3"/><rect x="112" y="69" width="13" height="13" rx="3"/>
+    <rect x="70" y="90" width="13" height="13" rx="3"/><rect x="91" y="90" width="13" height="13" rx="3"/><rect x="112" y="90" width="13" height="13" rx="3"/>
+  </g>
+  <circle cx="151" cy="76" r="9" fill="#22d3ee"/>
+  <path d="M151 76H203" stroke="#2563eb" stroke-width="3" stroke-dasharray="5 7"/>
+  <text x="230" y="72" fill="#24292f" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="650">Contribution animation is ready</text>
+  <text x="230" y="99" fill="#57606a" font-family="Segoe UI,Arial,sans-serif" font-size="14">It will refresh automatically after the first GitHub Actions run.</text>
+</svg>
