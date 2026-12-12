@@ -106,6 +106,8 @@ APIX Soluções e Serviços Empresariais — Grupo Mateus
 
 ## Let's connect
 
+**Professional portfolio:** built with React and Vite · [Explore the source code](https://github.com/michel-fiquene1/portfolio-michel)
+
 <p>
   <a href="https://www.linkedin.com/in/michel-jorge-fiquene-196658417/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://portifolio-profissional-michel.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-View-0D1117?style=for-the-badge&logo=netlify&logoColor=22D3EE"></a>
